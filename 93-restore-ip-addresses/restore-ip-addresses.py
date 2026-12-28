@@ -3,7 +3,6 @@ class Solution:
         n = len(s)
         if n < 4 or n > 12:
             return []
-
         res = []
         path = []
 
